@@ -6,56 +6,56 @@ import { Link } from 'react-router-dom';
 const SERVICE_CUTS = [
   {
     id: 1,
-    img: '/gallery/mens-cut-1.jpg',
+    img: '/gallery/GalleryPage (1).jpg',
     title: 'Precision Haircut',
     tag: "Men's",
     desc: 'Classic scissor cut with blended sides and textured top.',
   },
   {
     id: 2,
-    img: '/gallery/mens-cut-2.jpg',
+    img: '/gallery/GalleryPage (2).jpg',
     title: 'Fade & Taper',
     tag: "Men's",
     desc: 'Clipper fade with a sharp taper – the signature Royal Edge look.',
   },
   {
     id: 3,
-    img: '/gallery/shave-1.jpg',
+    img: '/gallery/GalleryPage (3).jpg',
     title: 'Straight Razor Shave',
     tag: 'Shave',
     desc: 'Hot-towel ritual with straight razor for a glass-smooth finish.',
   },
   {
     id: 4,
-    img: '/gallery/wash-1.jpg',
+    img: '/gallery/GalleryPage (4).jpg',
     title: 'Scalp & Hair Wash',
     tag: 'Treatment',
     desc: 'Relaxing shampoo and deep-condition treatment at the wash basin.',
   },
   {
     id: 5,
-    img: '/gallery/beard-trim-1.jpg',
+    img: '/gallery/GalleryPage (5).jpg',
     title: 'Beard Sculpt & Trim',
     tag: 'Beard',
     desc: 'Shape, edge and define your beard with expert precision.',
   },
   {
     id: 6,
-    img: '/gallery/blowdry-1.jpg',
+    img: '/gallery/GalleryPage (6).jpg',
     title: 'Blowout & Style',
     tag: "Men's",
     desc: 'Blow-dry and product finish for a polished everyday look.',
   },
   {
     id: 7,
-    img: '/gallery/mens-blowdry.jpg',
+    img: '/gallery/GalleryPage (7).jpg',
     title: 'Style Finish',
     tag: "Men's",
     desc: 'Hot tools and matte clay used to define and set the final style.',
   },
   {
     id: 8,
-    img: '/gallery/womens-styling.avif',
+    img: '/gallery/GalleryPage (1).avif',
     title: "Women's Blowout",
     tag: "Women's",
     desc: 'Volumising blowout using round brush for bounce and shine.',
@@ -65,7 +65,7 @@ const SERVICE_CUTS = [
 const RESULTS = [
   {
     id: 1,
-    img: '/gallery/womens-result-1.jpg',
+    img: '/gallery/GalleryPage (8).jpg',
     title: 'Layered Lob',
     tag: "Women's",
     rating: 5,
@@ -74,7 +74,7 @@ const RESULTS = [
   },
   {
     id: 2,
-    img: '/gallery/womens-result-2.jpg',
+    img: '/gallery/GalleryPage.jsx.jpg',
     title: 'Textured Mid-Length',
     tag: "Women's",
     rating: 5,
@@ -83,7 +83,7 @@ const RESULTS = [
   },
   {
     id: 3,
-    img: '/gallery/womens-result-3.jpg',
+    img: '/gallery/GalleryPage.jsx (2).jpg',
     title: 'Sleek Bob',
     tag: "Women's",
     rating: 5,
@@ -92,7 +92,7 @@ const RESULTS = [
   },
   {
     id: 4,
-    img: '/gallery/womens-result-4.jpg',
+    img: '/gallery/GalleryPage.jsx (3).jpg',
     title: 'Blonde Lob',
     tag: 'Color',
     rating: 5,
@@ -101,7 +101,7 @@ const RESULTS = [
   },
   {
     id: 5,
-    img: '/gallery/womens-result-5.jpg',
+    img: '/gallery/GalleryPage.jsx (4).jpg',
     title: 'Shoulder-Length Cut',
     tag: "Women's",
     rating: 5,
@@ -110,7 +110,7 @@ const RESULTS = [
   },
   {
     id: 6,
-    img: '/gallery/womens-result-6.jpg',
+    img: '/gallery/GalleryPage.jsx (5).jpg',
     title: 'Brunette Bob with Highlights',
     tag: 'Color',
     rating: 5,

@@ -3,7 +3,7 @@ import React from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
-const BRAND_LOGO_SRC = '/@fs/C:/Users/PRITHVIRAJ/.cursor/projects/c-Users-PRITHVIRAJ-Downloads-royal-edge-v2-1-with-gallery-royal-edge-upgraded/assets/c__Users_PRITHVIRAJ_AppData_Roaming_Cursor_User_workspaceStorage_dc93458ab67a09ced59c38da9f6124e1_images_ChatGPT_Image_May_4__2026__06_21_59_PM-2650c734-88d5-4636-bbf4-811c09a497e6.png';
+const BRAND_LOGO_SRC = '/royal-edge-logo.png';
 const BRAND_LOGO_FALLBACK = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="%23e8c97a"/><stop offset="100%" stop-color="%23c9a84c"/></linearGradient></defs><rect width="120" height="120" rx="60" fill="%230d0d0d"/><circle cx="60" cy="60" r="58" fill="none" stroke="url(%23g)" stroke-width="3"/><text x="60" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="42" font-weight="700" fill="url(%23g)">RE</text></svg>';
 
 export default function Navbar() {
